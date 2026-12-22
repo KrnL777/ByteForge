@@ -54,7 +54,7 @@ ByteForge <input_file> <output_file> <array_name>
 ByteForge image.png image.h ImageData
 ```
 
-The generated file will be saved in:
+> - The generated file will be saved in:
 
 ```text
 Output/image.h
