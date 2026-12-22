@@ -28,14 +28,14 @@
 
 ## Build
 
-Clone the repository:
+> - Clone the repository:
 
 ```bash
 git clone https://github.com/KrnL777/ByteForge.git
 cd ByteForge
 ```
 
-Configure and build:
+> - Configure and build:
 
 ```bash
 cmake -S . -B build
